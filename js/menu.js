@@ -59,13 +59,30 @@ if (langSwitcher && langSwitcherBtn && langMenu) {
         botonIdioma.addEventListener("click", function () {
             const idioma = botonIdioma.getAttribute("data-lang");
             const dominio = window.location.hostname;
+            const destino = botonIdioma.getAttribute("data-href");
+
+            // Si existe una versión propia en ese idioma (español <-> inglés),
+            // vamos a esa página real en lugar de usar Google Translate.
+            if (destino) {
+                // Recordamos la elección para la próxima vez que entre al dominio
+                try { localStorage.setItem("idiomaPreferido", idioma); } catch (e) {}
+                document.cookie = `googtrans=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/`;
+                if (dominio) {
+                    document.cookie = `googtrans=; expires=Thu, 01 Jan 1970 00:00:00 GMT; domain=${dominio}; path=/`;
+                }
+                window.location.href = destino;
+                return;
+            }
+
+            // Idioma original de la página ("es" o "en")
+            const idiomaPagina = (document.documentElement.lang || "es").slice(0, 2);
 
             // Mismo mecanismo (cookie "googtrans" + recarga) que usa el botón
             // "ES" para resetear el idioma: es la forma fiable de decirle a
             // Google Translate qué idioma mostrar al cargar la página.
-            document.cookie = `googtrans=/es/${idioma}; path=/`;
+            document.cookie = `googtrans=/${idiomaPagina}/${idioma}; path=/`;
             if (dominio) {
-                document.cookie = `googtrans=/es/${idioma}; domain=${dominio}; path=/`;
+                document.cookie = `googtrans=/${idiomaPagina}/${idioma}; domain=${dominio}; path=/`;
             }
             window.location.reload();
         });

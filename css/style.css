@@ -1085,6 +1085,33 @@ select:focus-visible, textarea:focus-visible {
 .tourism-hero .about-hero-text { background: var(--tourism-mint); }
 .tourism-page .about-hero-text h1 { color: var(--tourism-ink); font-size: 2.45rem; line-height: 1.15; }
 .tourism-page .about-hero-text .icon-leaf { color: var(--tourism-green); }
+/* Introducción de turismo: texto a la izquierda, foto polaroid a la derecha */
+.tourism-intro-layout { display: grid; grid-template-columns: minmax(0, 1fr) 300px; align-items: center; gap: 72px; max-width: 1060px; }
+.tourism-intro-layout .tourism-intro-copy { max-width: none; text-align: left; padding-left: 26px; border-left: 4px solid var(--tourism-green); }
+.tourism-intro-layout .tourism-intro-copy p:first-child { font-size: 1.3rem; line-height: 1.55; font-weight: 600; color: var(--tourism-ink); }
+.tourism-intro-layout .tourism-intro-copy p + p { margin-top: 18px; font-size: 1.06rem; }
+.tourism-polaroid {
+    width: 100%; margin: 0; padding: 12px 12px 0;
+    background: var(--white); border-radius: 4px;
+    box-shadow: var(--shadow-lg);
+    transform: rotate(2.5deg);
+    transition: transform 0.35s ease, box-shadow 0.35s ease;
+    cursor: zoom-in;
+}
+.tourism-polaroid:hover { transform: rotate(0deg) scale(1.03); box-shadow: 0 26px 55px rgba(15, 35, 24, 0.24); }
+.tourism-polaroid-open { position: relative; display: block; width: 100%; padding: 0; border: 0; background: none; cursor: zoom-in; }
+.tourism-polaroid-open:focus-visible { outline: 3px solid var(--tourism-green); outline-offset: 4px; }
+.tourism-polaroid img { display: block; width: 100%; aspect-ratio: 1 / 1; object-fit: cover; object-position: center 10%; border-radius: 2px; }
+.tourism-polaroid-zoom {
+    position: absolute; right: 10px; bottom: 10px;
+    display: grid; place-items: center; width: 36px; height: 36px;
+    border-radius: 50%; background: rgba(255, 255, 255, 0.92); color: var(--tourism-ink);
+    font-size: 0.95rem; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+    transition: transform 0.25s ease;
+}
+.tourism-polaroid:hover .tourism-polaroid-zoom { transform: scale(1.12); }
+.tourism-polaroid figcaption { padding: 10px 4px 12px; text-align: center; font-family: var(--font-script); font-size: 1.5rem; font-weight: 700; line-height: 1.1; color: var(--tourism-ink); }
+.gallery-lightbox.tourism-lightbox { width: auto; max-width: 92vw; }
 .tourism-page .section-title { color: var(--tourism-ink); }
 .tourism-intro { background: var(--white); }
 .tourism-intro-copy,
@@ -1134,6 +1161,7 @@ select:focus-visible, textarea:focus-visible {
     width: min(92vw, 1100px);
     max-width: none;
     max-height: 92vh;
+    margin: auto;
     padding: 48px 20px 20px;
     border: 0;
     border-radius: var(--radius-lg);

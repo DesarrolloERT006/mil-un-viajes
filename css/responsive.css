@@ -43,6 +43,8 @@
     .tourism-experience-grid li:last-child { grid-column: 1 / -1; }
     .tourism-mantras { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     .tourism-mantras p:last-child { grid-column: 1 / -1; }
+    .tourism-intro-layout { grid-template-columns: minmax(0, 1fr) 250px; gap: 48px; }
+    .tourism-polaroid figcaption { font-size: 1.3rem; }
     .gallery-mosaic-grid { grid-template-columns: repeat(2, 1fr); }
 
     .hero-search-bar { padding: 18px; }
@@ -71,6 +73,8 @@
     .volunteer-stay-image { width: min(100%, 520px); height: auto; margin: 0 auto; }
     .volunteer-impact-layout { grid-template-columns: 1fr; gap: 24px; }
     .volunteer-impact-image { width: min(100%, 520px); height: auto; margin: 0 auto; }
+    .tourism-intro-layout { grid-template-columns: 1fr; gap: 36px; }
+    .tourism-polaroid { width: min(100%, 280px); justify-self: center; }
     .tourism-change-layout { grid-template-columns: 1fr; gap: 24px; }
     .tourism-change-image { width: min(100%, 520px); height: auto; margin: 0 auto; }
     .tourism-closing-layout { grid-template-columns: 1fr; gap: 24px; }
@@ -170,6 +174,8 @@
     .volunteer-page .about-hero-text h1 { font-size: 2rem; }
     .volunteer-page .section { padding: 38px 0; }
     .tourism-page .about-hero-text h1 { font-size: 2rem; }
+    .tourism-intro-layout .tourism-intro-copy p:first-child { font-size: 1.15rem; }
+    .tourism-intro-layout .tourism-intro-copy { padding-left: 18px; }
     .tourism-page .section { padding: 38px 0; }
     .tourism-experience-grid,
     .tourism-mantras { grid-template-columns: 1fr; }

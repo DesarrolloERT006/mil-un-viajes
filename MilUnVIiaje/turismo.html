@@ -20,6 +20,10 @@
 
     <!-- SEO: Canonical -->
     <link rel="canonical" href="https://fundacionsolidariacidci.com/MilUnVIiaje/turismo.html">
+    <!-- SEO internacional: versión en español (Ecuador) y en inglés (resto del mundo) -->
+    <link rel="alternate" hreflang="es" href="https://fundacionsolidariacidci.com/MilUnVIiaje/turismo.html">
+    <link rel="alternate" hreflang="en" href="https://fundacionsolidariacidci.com/en/MilUnVIiaje/turismo.html">
+    <link rel="alternate" hreflang="x-default" href="https://fundacionsolidariacidci.com/en/MilUnVIiaje/turismo.html">
 
     <!-- Open Graph / Facebook / WhatsApp -->
     <meta property="og:type" content="website">
@@ -28,6 +32,7 @@
     <meta property="og:description" content="Turismo solidario en Ecuador: combina tu voluntariado o pasantía con destinos naturales, culturales y comunitarios en San Luis de Pambil, Bolívar.">
     <meta property="og:image" content="https://fundacionsolidariacidci.com/img/Turismo.png">
     <meta property="og:locale" content="es_EC">
+    <meta property="og:locale:alternate" content="en_US">
     <meta property="og:site_name" content="Fundación CIDCI - Mil Un Viajes">
 
     <!-- Twitter Card -->
@@ -85,7 +90,7 @@
                     <i class="fas fa-globe"></i> <span class="texto-idioma">Idioma</span> <i class="fas fa-chevron-down lang-caret"></i>
                 </button>
                 <ul class="lang-menu" id="langMenu">
-                    <li><button type="button" data-lang="en">English</button></li>
+                    <li><button type="button" data-lang="en" data-href="../en/MilUnVIiaje/turismo.html">English</button></li>
                     <li><button type="button" data-lang="fr">Français</button></li>
                     <li><button type="button" data-lang="ru">Ruso</button></li>
                     <li><button type="button" data-lang="de">Alemán</button></li>
@@ -140,9 +145,18 @@
 
     <main>
         <section class="section tourism-intro">
-            <div class="container tourism-intro-copy">
-                <p>¿Quieres conocer lugares extraordinarios, explorar la naturaleza y vivir experiencias que van más allá del turismo tradicional?</p>
-                <p>En <strong>Fundación CIDCI</strong> te invitamos a descubrir destinos donde cada viaje se convierte en una oportunidad para <strong>conocer, aprender, compartir y contribuir</strong>.</p>
+            <div class="container tourism-intro-layout">
+                <div class="tourism-intro-copy">
+                    <p>¿Quieres conocer lugares extraordinarios, explorar la naturaleza y vivir experiencias que van más allá del turismo tradicional?</p>
+                    <p>En <strong>Fundación CIDCI</strong> te invitamos a descubrir destinos donde cada viaje se convierte en una oportunidad para <strong>conocer, aprender, compartir y contribuir</strong>.</p>
+                </div>
+                <figure class="tourism-polaroid">
+                    <button class="tourism-polaroid-open" type="button" aria-label="Ampliar foto: bienvenida a una viajera en el aeropuerto de Guayaquil">
+                        <img src="../img/EUR.jpeg" alt="Bienvenida a una viajera en el aeropuerto de Guayaquil" loading="lazy">
+                        <span class="tourism-polaroid-zoom" aria-hidden="true"><i class="fas fa-magnifying-glass-plus"></i></span>
+                    </button>
+                    <figcaption>¡Bienvenidos a Ecuador!</figcaption>
+                </figure>
             </div>
         </section>
 
@@ -205,6 +219,13 @@
         </div>
     </footer>
 
+    <!-- FOTO AMPLIADA (POLAROID DE LA INTRODUCCIÓN) -->
+    <dialog class="gallery-lightbox tourism-lightbox" aria-label="Foto ampliada">
+        <button class="gallery-lightbox-close" type="button" aria-label="Cerrar imagen">&times;</button>
+        <img class="gallery-lightbox-image" src="../img/EUR.jpeg" alt="Bienvenida a una viajera en el aeropuerto de Guayaquil">
+        <p class="gallery-lightbox-caption">¡Bienvenidos a Ecuador!</p>
+    </dialog>
+
     <!-- BOTÓN FLOTANTE WHATSAPP -->
     <a href="whatsapp://send?phone=593993196208&text=Hola,%20deseo%20más%20información%20sobre%20turismo%20solidario" class="whatsapp-btn">
         <i class="fab fa-whatsapp"></i>
@@ -213,6 +234,25 @@
     <!-- Scripts JavaScript Conectados -->
     <script src="../js/main.js"></script>
     <script src="../js/menu.js"></script>
+
+    <!-- Ampliar la foto polaroid de la introducción -->
+    <script>
+        (function () {
+            const polaroid = document.querySelector('.tourism-polaroid');
+            const lightbox = document.querySelector('.tourism-lightbox');
+            if (!polaroid || !lightbox) return;
+
+            polaroid.addEventListener('click', function () {
+                if (!lightbox.open) lightbox.showModal();
+            });
+            lightbox.querySelector('.gallery-lightbox-close').addEventListener('click', function () {
+                lightbox.close();
+            });
+            lightbox.addEventListener('click', function (e) {
+                if (e.target === lightbox || e.target.classList.contains('gallery-lightbox-image')) lightbox.close();
+            });
+        })();
+    </script>
 
     <!-- Script para volver al Español -->
     <script>

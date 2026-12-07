@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- SEO and Meta Tags -->
+    <title>Internships in Ecuador for International Students | CIDCI</title>
+    <meta name="description" content="University internships in Ecuador for international students, community development internships, and Spanish learning and volunteering with CIDCI Foundation.">
+
+    <!-- Google Fonts & Font Awesome -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Caveat:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <!-- Linked Stylesheets -->
+    <link rel="stylesheet" href="../../css/style.css">
+    <link rel="stylesheet" href="../../css/responsive.css">
+    <link rel="icon" type="image/png" href="../../img/logo-cidci.png">
+
+    <!-- SEO: Canonical -->
+    <link rel="canonical" href="https://fundacionsolidariacidci.com/en/MilUnVIiaje/index.html">
+    <!-- International SEO: Spanish version (Ecuador) and English version (rest of the world) -->
+    <link rel="alternate" hreflang="es" href="https://fundacionsolidariacidci.com/MilUnVIiaje/index.html">
+    <link rel="alternate" hreflang="en" href="https://fundacionsolidariacidci.com/en/MilUnVIiaje/index.html">
+    <link rel="alternate" hreflang="x-default" href="https://fundacionsolidariacidci.com/en/MilUnVIiaje/index.html">
+
+    <!-- Open Graph / Facebook / WhatsApp -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://fundacionsolidariacidci.com/en/MilUnVIiaje/index.html">
+    <meta property="og:title" content="Internships in Ecuador for International Students | CIDCI">
+    <meta property="og:description" content="University internships in Ecuador for international students, community development internships, and Spanish learning and volunteering with CIDCI Foundation.">
+    <meta property="og:image" content="https://fundacionsolidariacidci.com/img/INICIO.jpeg">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:locale:alternate" content="es_EC">
+    <meta property="og:site_name" content="CIDCI Foundation - Mil Un Viajes">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Internships in Ecuador for International Students | CIDCI">
+    <meta name="twitter:description" content="University internships in Ecuador for international students, community development internships, and Spanish learning and volunteering with CIDCI Foundation.">
+    <meta name="twitter:image" content="https://fundacionsolidariacidci.com/img/INICIO.jpeg">
+
+    <!-- Structured data (Schema.org) -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "NGO",
+        "name": "International Community Innovation and Development Center (CIDCI)",
+        "alternateName": "Mil Un Viajes",
+        "url": "https://fundacionsolidariacidci.com/en/MilUnVIiaje/index.html",
+        "logo": "https://fundacionsolidariacidci.com/img/logo-cidci.png",
+        "description": "Nonprofit foundation in Ecuador offering university internships, international internships for international students, community development internships, and Spanish learning and volunteering in San Luis de Pambil, Bolívar.", "keywords": "University internships in Ecuador, Internships in Ecuador for international students, International internships in Ecuador, Community development internships in Ecuador, Spanish learning and volunteering in Ecuador, Volunteer in Ecuador, Pre-professional internships in Ecuador, Community service in Ecuador, Responsible travel in Ecuador, CIDCI Foundation",
+        "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "San Luis de Pambil",
+            "addressRegion": "Bolívar",
+            "addressCountry": "EC"
+        },
+        "telephone": "+593993196208",
+        "sameAs": []
+    }
+    </script>
+
+    <!-- STYLES ADDED TO CREATE THE SOFT WAVE AND HIDE THE TIP OF THE PHOTO -->
+    <style>
+        .hero {
+            position: relative !important;
+            overflow: hidden !important;
+        }
+
+        /* Clear any previous styles that distorted the image */
+        .hero-static-img {
+            clip-path: none !important;
+            transform: none !important;
+            margin-top: 0 !important;
+            width: 100% !important;
+            height: 100% !important;
+            object-fit: cover !important;
+        }
+
+        /* Create the new wave-shaped curve with an SVG */
+        .hero-wave-divider {
+            position: absolute;
+            top: -1px; /* Prevents any ghost line between the menu and the photo */
+            left: 0;
+            width: 100%;
+            overflow: hidden;
+            line-height: 0;
+            z-index: 2; /* Above the photo, to cover the white bump */
+        }
+
+        .hero-wave-divider svg {
+            position: relative;
+            display: block;
+            width: calc(100% + 1.3px);
+            height: 160px; /* Ideal height to cover the left tip */
+        }
+
+        .hero-wave-divider .shape-fill {
+            fill: #ffffff; /* Blends with the white of the menu */
+        }
+
+        /* =========================================
+           FIX: SEPARATE TEXT PROTECTION
+           ========================================= */
+        .hero-content {
+            position: relative;
+            z-index: 3 !important;
+        }
+
+        .hero-tagline {
+            /* Let the original style.css file control its position on the right */
+            z-index: 3 !important;
+        }
+
+
+        .hero-content .eyebrow,
+        .hero-content h1,
+        .hero-content p,
+        .hero-tagline {
+            /* Creates a dark shadow behind the letters to separate them from the light background */
+            text-shadow: 0 2px 5px rgba(0, 0, 0, 0.9), 0 3px 18px rgba(0, 0, 0, 0.72) !important;
+        }
+
+        .hero-tagline {
+            color: #fff !important;
+            -webkit-text-stroke: 0.35px rgba(255, 255, 255, 0.45);
+            text-shadow: 0 2px 4px rgba(0, 0, 0, 0.95), 0 4px 14px rgba(0, 0, 0, 0.9), 0 0 24px rgba(0, 0, 0, 0.65) !important;
+        }
+
+        /* =========================================
+           LOGO SIZE FOR MOBILE PHONES ONLY
+           ========================================= */
+        @media (max-width: 768px) {
+            .brand-logo {
+                height: 56px !important;
+                width: auto !important;
+                max-height: none !important;
+            }
+            
+            /* Optional: slightly adjust the menu so the larger logo fits well */
+            .navbar {
+                padding-top: 10px !important;
+                padding-bottom: 10px !important;
+            }
+        }
+        .hero::after {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background:
+                radial-gradient(ellipse 265px 215px at 88% 50%, rgba(5, 28, 45, 0.78) 0%, rgba(5, 28, 45, 0.48) 48%, rgba(5, 28, 45, 0) 100%),
+                linear-gradient(
+                    to right,
+                    rgba(5, 28, 45, 0.74) 0%,
+                    rgba(5, 28, 45, 0.52) 32%,
+                    rgba(5, 28, 45, 0.2) 62%,
+                    rgba(5, 28, 45, 0) 78%
+                );
+            z-index: 1;
+            pointer-events: none;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- HEADER / NAVIGATION -->
+    <header class="navbar">
+        <div class="navbar-left">
+            <a href="index.html" style="display:flex; align-items:center; gap:8px;">
+                <img src="../../img/nuevologo.jpeg" alt="CIDCI Foundation" class="brand-logo">
+            </a>
+        </div>
+
+        <nav class="nav-links-desktop">
+            <a href="index.html" class="active">Home</a>
+            <a href="nosotros.html">About Us</a>
+            <a href="pasantias.html">Internships</a>
+            <a href="voluntarios.html">Volunteers</a>
+            <a href="turismo.html">Tourism</a>
+            <a href="mundomejor.html">Better World</a>
+            <a href="galeria.html">Gallery</a>
+            <a href="blog.html">Blog</a>
+            <a href="contacto.html">Contact</a>
+        </nav>
+
+        <div class="navbar-right">
+            <button type="button" class="navbar-search-btn" onclick="window.location.href='contacto.html'" aria-label="Search programs">
+                <i class="fas fa-search"></i>
+            </button>
+            <button onclick="restaurarIdioma()" class="btn-espanol">🇺🇸 <span class="texto-es">EN</span></button>
+            <div class="lang-switcher" id="langSwitcher">
+                <button type="button" class="lang-switcher-btn" id="langSwitcherBtn" aria-haspopup="true" aria-expanded="false">
+                    <i class="fas fa-globe"></i> <span class="texto-idioma">Language</span> <i class="fas fa-chevron-down lang-caret"></i>
+                </button>
+                <ul class="lang-menu" id="langMenu">
+                    <li><button type="button" data-lang="es" data-href="../../MilUnVIiaje/index.html">Español</button></li>
+                    <li><button type="button" data-lang="fr">Français</button></li>
+                    <li><button type="button" data-lang="ru">Русский</button></li>
+                    <li><button type="button" data-lang="de">Deutsch</button></li>
+                    <li><button type="button" data-lang="it">Italiano</button></li>
+                    <li><button type="button" data-lang="pt">Português</button></li>
+                    <li><button type="button" data-lang="zh-CN">中文</button></li>
+                    <li><button type="button" data-lang="ar">العربية</button></li>
+                    <li><button type="button" data-lang="ja">日本語</button></li>
+                </ul>
+            </div>
+            <div id="google_translate_element" class="google-translate-hidden"></div>
+
+            <a href="contacto.html" class="btn-cta btn-blue"><i class="fas fa-user-plus"></i> Join now</a>
+
+            <button id="menu-btn" aria-label="Open menu">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </header>
+    <div class="navbar-curve">
+        <svg viewBox="0 0 1440 75" preserveAspectRatio="none"><path d="M0,0 L1440,0 L1440,8 C1000,9 600,10 300,16 C180,22 60,55 0,70 Z" fill="var(--white)"></path></svg>
+    </div>
+    <nav id="menu-lateral">
+        <div class="menu-lateral-header">
+            <img src="../../img/logo-cidci.png" alt="CIDCI Foundation">
+            <span>CIDCI Foundation</span>
+            <button id="menu-cerrar" aria-label="Close menu">&times;</button>
+        </div>
+        <a href="index.html"><i class="fas fa-house"></i> Home</a>
+        <a href="nosotros.html"><i class="fas fa-people-group"></i> About Us</a>
+        <a href="pasantias.html"><i class="fas fa-user-graduate"></i> Internships</a>
+        <a href="voluntarios.html"><i class="fas fa-hands-helping"></i> Volunteers</a>
+        <a href="turismo.html"><i class="fas fa-mountain-sun"></i> Tourism</a>
+        <a href="mundomejor.html"><i class="fas fa-seedling"></i> Better World</a>
+        <a href="galeria.html"><i class="fas fa-images"></i> Gallery</a>
+        <a href="blog.html"><i class="fas fa-newspaper"></i> Blog</a>
+        <a href="contacto.html"><i class="fas fa-envelope"></i> Contact</a>
+        <div class="menu-lateral-cta">
+            <a href="contacto.html" class="btn btn-blue" style="width:100%;">Join now</a>
+        </div>
+    </nav>
+    <div id="menu-overlay" class="menu-overlay"></div>
+
+    <!-- MAIN HERO (STATIC IMAGE WITH SOFT WAVE) -->
+    <section class="hero">
+        
+        <!-- WAVE-SHAPED SVG DIVIDER THAT REPLACES THE TIP -->
+        <div class="hero-wave-divider">
+            <svg data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 200" preserveAspectRatio="none">
+                <!-- Adjusted curve: rises over the volcano (center-right) and dips deep on the left -->
+                <path d="M0,0 L1440,0 L1440,40 C1000,60 400,20 0,160 Z" class="shape-fill"></path>
+            </svg>
+        </div>
+
+        <img class="hero-static-img" src="../../img/ultimo.jpeg" alt="San Luis de Pambil, Bolívar">
+    
+        <div class="hero-content">
+            <span class="eyebrow eyebrow-plain">Responsible Travel</span>
+            <h1>Live an experience<br><span class="script-text" style="font-size: 1.35em; color: #6fe06a;">and leave your mark</span></h1>
+            <p>Connect with communities, learn about new cultures, contribute your talent and be part of the change.</p>
+            <div class="hero-badges hero-badges-compact">
+                <a href="pasantias.html" class="hero-badge badge-blue"><i class="fas fa-user-graduate"></i> University internships</a>
+                <a href="voluntarios.html" class="hero-badge badge-green"><i class="fas fa-hands-helping"></i> Volunteering</a>
+                <a href="turismo.html" class="hero-badge badge-gold"><i class="fas fa-mountain-sun"></i> Responsible travel</a>
+            </div>
+        </div>
+
+        <div class="hero-tagline">
+            Your talent<br>transforms<br>too
+            <div class="hero-tagline-icon"><span class="spark">✦</span><i class="far fa-heart"></i><span class="spark">✦</span></div>
+        </div>
+    </section>
+
+    <!-- FIVE INFO BLOCKS -->
+    <div class="pillars-bar">
+        <div class="container pillars-grid">
+            <a href="pasantias.html" class="pillar">
+                <span class="pillar-icon"><i class="fas fa-user-graduate"></i></span>
+                <h4>For university interns</h4>
+
+            </a>
+            <a href="voluntarios.html" class="pillar">
+                <span class="pillar-icon"><i class="fas fa-hands-helping"></i></span>
+                <h4>For volunteers</h4>
+
+            </a>
+            <a href="turismo.html" class="pillar">
+                <span class="pillar-icon"><i class="fas fa-people-group"></i></span>
+                <h4>Travel and learn Spanish</h4>
+
+            </a>
+            <a href="https://www.facebook.com/share/1938rxtDiR/" target="_blank" rel="noopener" class="pillar">
+                <span class="pillar-icon pillar-logo"><img src="../../img/logo.jpeg" alt="1001 Viajes logo"></span>
+                <h4>1001 Viajes</h4>
+
+            </a>
+            <a href="mundomejor.html" class="pillar">
+                <span class="pillar-icon"><i class="fas fa-seedling"></i></span>
+                <h4>For a better world</h4>
+
+            </a>
+        </div>
+    </div>
+
+    <!-- SINGLE BAND: CAREERS + COLLAGE + BENEFITS + VISUAL BLOCK -->
+    <section class="section mission-strip">
+        <div class="container mission-strip-grid">
+            <img src="../../img/Diferente.png" alt="Different careers, one purpose - Internships + Volunteering = Real impact" class="mission-banner-img" loading="lazy">
+
+            <div class="mission-benefits">
+                <h2 class="section-title" style="text-align:left; font-size: 1.3rem; margin-bottom: 6px;">Why choose CIDCI?</h2>
+                <ul class="why-checklist">
+                    <li><i class="fas fa-check-circle"></i> Experiences in real communities.</li>
+                    <li><i class="fas fa-check-circle"></i> Professional and local support.</li>
+                    <li><i class="fas fa-check-circle"></i> Certification when you complete your experience.</li>
+                    <li><i class="fas fa-check-circle"></i> <span class="checklist-badge">100% safety and logistics throughout the process.</span></li>
+                    <li><i class="fas fa-check-circle"></i> Network of universities and international partners.</li>
+                    <li><i class="fas fa-check-circle"></i> Opportunities for personal and professional growth.</li>
+                </ul>
+                <a href="contacto.html" class="btn btn-green">Learn more about our programs <i class="fas fa-arrow-right"></i></a>
+            </div>
+
+            <div class="viaje-visual">
+                <img src="../../img/laguna.jpeg" alt="Community spaces in San Luis de Pambil">
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer-slim">
+        <div class="container footer-slim-inner">
+            <div class="footer-slim-left">
+                <i class="fas fa-globe"></i>
+                <span class="footer-slim-divider"></span>
+                <i class="fas fa-location-dot"></i> We are located in Ecuador
+            </div>
+            <div class="footer-slim-center">Connecting global talent with local communities</div>
+            <div class="footer-slim-right">
+                <div class="footer-slim-socials">
+                    <a href="https://www.facebook.com/share/1938rxtDiR/" target="_blank" rel="noopener" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="https://www.instagram.com/tourism__1001_viajes/" target="_blank" rel="noopener" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                </div>
+                <a href="contacto.html" class="footer-slim-cta"><i class="fas fa-envelope"></i> Contact us</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- FLOATING WHATSAPP BUTTON -->
+    <a href="whatsapp://send?phone=593993196208&text=Hello,%20I%20would%20like%20more%20information" class="whatsapp-btn">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+   <!-- Linked JavaScript Scripts -->
+    <script src="../../js/main.js"></script>
+    <script src="../../js/menu.js"></script>
+
+    <!-- Script to return to the original language (English) -->
+    <script>
+        function restaurarIdioma() {
+            let dominio = window.location.hostname;
+            document.cookie = `googtrans=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/`;
+            document.cookie = `googtrans=; expires=Thu, 01 Jan 1970 00:00:00 GMT; domain=${dominio}; path=/`;
+            window.location.reload();
+        }
+    </script>
+
+    <!-- GOOGLE TRANSLATE SCRIPT -->
+    <script type="text/javascript">
+        function googleTranslateElementInit() {
+            new google.translate.TranslateElement({
+                pageLanguage: 'en',
+                includedLanguages: 'es,fr,de,it,pt,zh-CN,ar,ja,ru',
+                layout: google.translate.TranslateElement.InlineLayout.SIMPLE
+            }, 'google_translate_element');
+        }
+    </script>
+    <script type="text/javascript" src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+</body>
+</html>

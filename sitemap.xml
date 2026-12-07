@@ -1,12 +1,112 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://fundacionsolidariacidci.com/MilUnVIiaje/index.html</loc></url>
-  <url><loc>https://fundacionsolidariacidci.com/MilUnVIiaje/nosotros.html</loc></url>
-  <url><loc>https://fundacionsolidariacidci.com/MilUnVIiaje/pasantias.html</loc></url>
-  <url><loc>https://fundacionsolidariacidci.com/MilUnVIiaje/voluntarios.html</loc></url>
-  <url><loc>https://fundacionsolidariacidci.com/MilUnVIiaje/turismo.html</loc></url>
-  <url><loc>https://fundacionsolidariacidci.com/MilUnVIiaje/mundomejor.html</loc></url>
-  <url><loc>https://fundacionsolidariacidci.com/MilUnVIiaje/galeria.html</loc></url>
-  <url><loc>https://fundacionsolidariacidci.com/MilUnVIiaje/blog.html</loc></url>
-  <url><loc>https://fundacionsolidariacidci.com/MilUnVIiaje/contacto.html</loc></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://fundacionsolidariacidci.com/MilUnVIiaje/index.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://fundacionsolidariacidci.com/MilUnVIiaje/index.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://fundacionsolidariacidci.com/en/MilUnVIiaje/index.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://fundacionsolidariacidci.com/en/MilUnVIiaje/index.html"/>
+  </url>
+  <url>
+    <loc>https://fundacionsolidariacidci.com/en/MilUnVIiaje/index.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://fundacionsolidariacidci.com/MilUnVIiaje/index.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://fundacionsolidariacidci.com/en/MilUnVIiaje/index.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://fundacionsolidariacidci.com/en/MilUnVIiaje/index.html"/>
+  </url>
+  <url>
+    <loc>https://fundacionsolidariacidci.com/MilUnVIiaje/nosotros.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://fundacionsolidariacidci.com/MilUnVIiaje/nosotros.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://fundacionsolidariacidci.com/en/MilUnVIiaje/nosotros.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://fundacionsolidariacidci.com/en/MilUnVIiaje/nosotros.html"/>
+  </url>
+  <url>
+    <loc>https://fundacionsolidariacidci.com/en/MilUnVIiaje/nosotros.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://fundacionsolidariacidci.com/MilUnVIiaje/nosotros.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://fundacionsolidariacidci.com/en/MilUnVIiaje/nosotros.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://fundacionsolidariacidci.com/en/MilUnVIiaje/nosotros.html"/>
+  </url>
+  <url>
+    <loc>https://fundacionsolidariacidci.com/MilUnVIiaje/pasantias.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://fundacionsolidariacidci.com/MilUnVIiaje/pasantias.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://fundacionsolidariacidci.com/en/MilUnVIiaje/pasantias.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://fundacionsolidariacidci.com/en/MilUnVIiaje/pasantias.html"/>
+  </url>
+  <url>
+    <loc>https://fundacionsolidariacidci.com/en/MilUnVIiaje/pasantias.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://fundacionsolidariacidci.com/MilUnVIiaje/pasantias.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://fundacionsolidariacidci.com/en/MilUnVIiaje/pasantias.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://fundacionsolidariacidci.com/en/MilUnVIiaje/pasantias.html"/>
+  </url>
+  <url>
+    <loc>https://fundacionsolidariacidci.com/MilUnVIiaje/voluntarios.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://fundacionsolidariacidci.com/MilUnVIiaje/voluntarios.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://fundacionsolidariacidci.com/en/MilUnVIiaje/voluntarios.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://fundacionsolidariacidci.com/en/MilUnVIiaje/voluntarios.html"/>
+  </url>
+  <url>
+    <loc>https://fundacionsolidariacidci.com/en/MilUnVIiaje/voluntarios.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://fundacionsolidariacidci.com/MilUnVIiaje/voluntarios.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://fundacionsolidariacidci.com/en/MilUnVIiaje/voluntarios.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://fundacionsolidariacidci.com/en/MilUnVIiaje/voluntarios.html"/>
+  </url>
+  <url>
+    <loc>https://fundacionsolidariacidci.com/MilUnVIiaje/turismo.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://fundacionsolidariacidci.com/MilUnVIiaje/turismo.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://fundacionsolidariacidci.com/en/MilUnVIiaje/turismo.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://fundacionsolidariacidci.com/en/MilUnVIiaje/turismo.html"/>
+  </url>
+  <url>
+    <loc>https://fundacionsolidariacidci.com/en/MilUnVIiaje/turismo.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://fundacionsolidariacidci.com/MilUnVIiaje/turismo.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://fundacionsolidariacidci.com/en/MilUnVIiaje/turismo.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://fundacionsolidariacidci.com/en/MilUnVIiaje/turismo.html"/>
+  </url>
+  <url>
+    <loc>https://fundacionsolidariacidci.com/MilUnVIiaje/mundomejor.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://fundacionsolidariacidci.com/MilUnVIiaje/mundomejor.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://fundacionsolidariacidci.com/en/MilUnVIiaje/mundomejor.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://fundacionsolidariacidci.com/en/MilUnVIiaje/mundomejor.html"/>
+  </url>
+  <url>
+    <loc>https://fundacionsolidariacidci.com/en/MilUnVIiaje/mundomejor.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://fundacionsolidariacidci.com/MilUnVIiaje/mundomejor.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://fundacionsolidariacidci.com/en/MilUnVIiaje/mundomejor.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://fundacionsolidariacidci.com/en/MilUnVIiaje/mundomejor.html"/>
+  </url>
+  <url>
+    <loc>https://fundacionsolidariacidci.com/MilUnVIiaje/galeria.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://fundacionsolidariacidci.com/MilUnVIiaje/galeria.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://fundacionsolidariacidci.com/en/MilUnVIiaje/galeria.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://fundacionsolidariacidci.com/en/MilUnVIiaje/galeria.html"/>
+  </url>
+  <url>
+    <loc>https://fundacionsolidariacidci.com/en/MilUnVIiaje/galeria.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://fundacionsolidariacidci.com/MilUnVIiaje/galeria.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://fundacionsolidariacidci.com/en/MilUnVIiaje/galeria.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://fundacionsolidariacidci.com/en/MilUnVIiaje/galeria.html"/>
+  </url>
+  <url>
+    <loc>https://fundacionsolidariacidci.com/MilUnVIiaje/blog.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://fundacionsolidariacidci.com/MilUnVIiaje/blog.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://fundacionsolidariacidci.com/en/MilUnVIiaje/blog.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://fundacionsolidariacidci.com/en/MilUnVIiaje/blog.html"/>
+  </url>
+  <url>
+    <loc>https://fundacionsolidariacidci.com/en/MilUnVIiaje/blog.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://fundacionsolidariacidci.com/MilUnVIiaje/blog.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://fundacionsolidariacidci.com/en/MilUnVIiaje/blog.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://fundacionsolidariacidci.com/en/MilUnVIiaje/blog.html"/>
+  </url>
+  <url>
+    <loc>https://fundacionsolidariacidci.com/MilUnVIiaje/contacto.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://fundacionsolidariacidci.com/MilUnVIiaje/contacto.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://fundacionsolidariacidci.com/en/MilUnVIiaje/contacto.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://fundacionsolidariacidci.com/en/MilUnVIiaje/contacto.html"/>
+  </url>
+  <url>
+    <loc>https://fundacionsolidariacidci.com/en/MilUnVIiaje/contacto.html</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://fundacionsolidariacidci.com/MilUnVIiaje/contacto.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://fundacionsolidariacidci.com/en/MilUnVIiaje/contacto.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://fundacionsolidariacidci.com/en/MilUnVIiaje/contacto.html"/>
+  </url>
 </urlset>

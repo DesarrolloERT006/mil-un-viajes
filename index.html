@@ -2,8 +2,26 @@
 <html lang="es">
 <head>
     <meta charset="UTF-8">
-    <meta http-equiv="refresh" content="0; url=MilUnVIiaje/index.html">
+    <!-- Redirección según el idioma del visitante:
+         navegador en español -> versión en español; cualquier otro idioma -> versión en inglés.
+         Si el visitante ya eligió un idioma en el menú, se respeta su elección. -->
+    <script>
+        (function () {
+            var destinoEs = "MilUnVIiaje/index.html";
+            var destinoEn = "en/MilUnVIiaje/index.html";
+            var preferido = null;
+            try { preferido = localStorage.getItem("idiomaPreferido"); } catch (e) {}
+            var idiomaNavegador = (navigator.language || navigator.userLanguage || "es").toLowerCase();
+            var usarEspanol = preferido ? preferido === "es" : idiomaNavegador.indexOf("es") === 0;
+            window.location.replace(usarEspanol ? destinoEs : destinoEn);
+        })();
+    </script>
+    <noscript><meta http-equiv="refresh" content="0; url=MilUnVIiaje/index.html"></noscript>
     <link rel="canonical" href="https://fundacionsolidariacidci.com/MilUnVIiaje/index.html">
+    <!-- SEO internacional: versión en español (Ecuador) y en inglés (resto del mundo) -->
+    <link rel="alternate" hreflang="es" href="https://fundacionsolidariacidci.com/MilUnVIiaje/index.html">
+    <link rel="alternate" hreflang="en" href="https://fundacionsolidariacidci.com/en/MilUnVIiaje/index.html">
+    <link rel="alternate" hreflang="x-default" href="https://fundacionsolidariacidci.com/en/MilUnVIiaje/index.html">
     <title>CIDCI | Programas de Prácticas, Pasantías y Voluntariado en Ecuador</title>
     <meta name="description" content="Programas de prácticas en Ecuador: pasantías universitarias, prácticas preprofesionales, voluntariado y trabajo comunitario. Pasantías internacionales con Fundación CIDCI.">
 </head>
